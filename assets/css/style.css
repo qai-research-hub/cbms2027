@@ -70,15 +70,15 @@ button { font: inherit; }
 .heading-row h2, .cfp-copy h2 { font-size: clamp(34px,3.9vw,51px); line-height: 1.11; letter-spacing: -2px; font-weight: 900; margin: 0; }
 .heading-row p:not(.eyebrow) { color: var(--muted); line-height: 1.7; font-size: 14px; max-width: 330px; margin: 0; }
 .eyebrow-dark { color: var(--teal-dark); margin-bottom: 13px; }
-.people-section { padding-top: 73px; padding-bottom: 76px; }
+.people-section { padding-top: 78px; padding-bottom: 78px; }
 .people-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 20px; }
 .person-card { background: white; border: 1px solid #dfe7eb; border-radius: 10px; overflow: hidden; box-shadow: 0 5px 15px rgba(21,47,68,.045); }
-.person-photo { height: 178px; position: relative; overflow: hidden; display: grid; place-items: center; background: linear-gradient(145deg,#dceceb,#eef4f5); }
+.person-photo { height: 142px; position: relative; overflow: hidden; display: grid; place-items: center; background: linear-gradient(145deg,#dceceb,#eef4f5); }
 .person-photo:after { content:""; position:absolute; inset: auto 0 0; height: 42px; background: linear-gradient(transparent,rgba(12,32,50,.07)); pointer-events:none; }
-.person-photo .person-initials { color: #6b8b96; font-size: 56px; font-weight: 850; letter-spacing: -4px; }
+.person-photo .person-initials { color: #6b8b96; font-size: 46px; font-weight: 850; letter-spacing: -3px; }
 .person-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 32%; display: none; }
 .person-photo img.loaded { display: block; }
-.person-info { padding: 22px 24px 25px; min-height: 193px; }
+.person-info { padding: 20px 23px 22px; min-height: 184px; }
 .person-info h3 { font-size: 21px; font-weight: 850; letter-spacing: -.6px; margin: 0 0 7px; }
 .person-info p { font-size: 12.5px; color: #647586; line-height: 1.6; min-height: 39px; margin: 0 0 14px; }
 .person-info .role { display: block; color: #647584; text-transform: uppercase; letter-spacing: 1px; font-size: 10px; font-weight: 850; margin-bottom: 9px; }
@@ -115,11 +115,11 @@ button { font: inherit; }
 .paper-row strong { font-weight: 850; }
 .submission-card .note { border-left: 2px solid #41aba8; padding: 3px 0 3px 12px; margin: 19px 0 14px; font-size: 12px; }
 .subtle-link { font-size: 12px; font-weight: 850; color: var(--teal-dark); }
-.committee-section { padding: 35px 0; border-bottom: 1px solid #e7ecef; }
-.committee-content { display: flex; justify-content: space-between; gap: 30px; align-items: center; }
-.committee-content h2 { margin: 0; font-size: 23px; font-weight: 850; letter-spacing: -.6px; }
-.committee-content .eyebrow { margin-bottom: 6px; }
-.committee-content>p { font-size: 13px; color: var(--muted); margin: 0; }
+/* Committee sits within the same People area, beneath the organizers. */
+.committee-panel { margin-top: 38px; padding-top: 29px; border-top: 1px solid #dfe7eb; display: flex; justify-content: space-between; align-items: center; gap: 34px; }
+.committee-panel-heading .eyebrow { margin-bottom: 6px; }
+.committee-panel h3 { margin: 0; font-size: 24px; font-weight: 850; letter-spacing: -.7px; }
+.committee-panel>p { margin: 0; max-width: 420px; font-size: 13.5px; color: var(--muted); line-height: 1.7; }
 .footer { background: var(--ink-dark); color: white; padding: 36px 0 20px; }
 .footer-content { display: flex; gap: 28px; justify-content: space-between; align-items: flex-start; }
 .footer-content strong { font-size: 15px; }
@@ -153,7 +153,7 @@ button { font: inherit; }
   .people-grid { gap: 12px; }
   .person-info { padding: 18px 17px; }
   .person-info h3 { font-size:18px; }
-  .person-photo { height:145px; }
+  .person-photo { height:125px; }
   .about-layout,.cfp-layout { gap: 33px; }
 }
 @media (max-width: 650px) {
@@ -177,15 +177,15 @@ button { font: inherit; }
   .people-section { padding-top:58px; }
   .people-grid { grid-template-columns:1fr; gap:14px; }
   .person-card { display:flex; align-items:stretch; }
-  .person-photo { height:auto; min-height:170px; width:37%; flex-shrink:0; }
+  .person-photo { height:auto; min-height:152px; width:37%; flex-shrink:0; }
   .person-info { min-height:0; padding:17px 16px; }
   .person-info p { min-height:0; }
   .about-layout,.cfp-layout { grid-template-columns:1fr; }
   .about-heading h2 { font-size:38px; }
   .topics-grid { grid-template-columns:1fr; }
   .topic-card { padding:23px; }
-  .committee-content { display:block; }
-  .committee-content>p { margin-top:14px; }
+  .committee-panel { display:block; margin-top:28px; padding-top:25px; }
+  .committee-panel>p { margin-top:12px; }
   .footer-content { display:block; }
   .footer-links { margin-top:24px; }
 }
