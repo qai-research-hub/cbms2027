@@ -100,6 +100,7 @@ button { font: inherit; }
 .topic-heading h3 { margin: 0; font-size: 22px; letter-spacing: -.65px; line-height: 1.3; font-weight: 850; }
 .topic-card ul { margin: 0; padding: 0; list-style: none; }
 .topic-card li { font-size: 13px; color: #4a5f70; line-height: 1.6; padding: 10px 0 10px 19px; position: relative; }
+.topic-card li strong { color: #263c4c; font-weight: 750; }
 .topic-card li+li { border-top: 1px solid #f0f3f5; }
 .topic-card li:before { content: ""; position:absolute; left:0; top:18px; height:6px; width:6px; border-radius:50%; background:#27a5a2; }
 .cfp-section { background: #f3f7f8; }
@@ -116,10 +117,16 @@ button { font: inherit; }
 .submission-card .note { border-left: 2px solid #41aba8; padding: 3px 0 3px 12px; margin: 19px 0 14px; font-size: 12px; }
 .subtle-link { font-size: 12px; font-weight: 850; color: var(--teal-dark); }
 /* Committee sits within the same People area, beneath the organizers. */
-.committee-panel { margin-top: 38px; padding-top: 29px; border-top: 1px solid #dfe7eb; display: flex; justify-content: space-between; align-items: center; gap: 34px; }
+.committee-panel { margin-top: 44px; padding-top: 32px; border-top: 1px solid #dfe7eb; }
 .committee-panel-heading .eyebrow { margin-bottom: 6px; }
-.committee-panel h3 { margin: 0; font-size: 24px; font-weight: 850; letter-spacing: -.7px; }
-.committee-panel>p { margin: 0; max-width: 420px; font-size: 13.5px; color: var(--muted); line-height: 1.7; }
+.committee-panel h3 { margin: 0; font-size: 26px; font-weight: 850; letter-spacing: -.7px; }
+.committee-grid { display:grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 48px; margin-top: 24px; }
+.committee-member { padding: 15px 0 16px; border-top: 1px solid #e4ebee; display:flex; flex-direction:column; gap:4px; min-width:0; }
+.committee-member strong { color: var(--ink); font-size: 15px; font-weight: 800; line-height: 1.35; }
+.committee-member span { color: var(--muted); font-size: 12.5px; line-height: 1.55; }
+.committee-member sup { color: var(--teal-dark); font-size: 11px; margin-left: 2px; }
+.committee-note { margin: 15px 0 0; color: var(--muted); font-size: 11.5px; line-height: 1.6; }
+.committee-note span { color: var(--teal-dark); font-weight: 800; }
 .footer { background: var(--ink-dark); color: white; padding: 36px 0 20px; }
 .footer-content { display: flex; gap: 28px; justify-content: space-between; align-items: flex-start; }
 .footer-content strong { font-size: 15px; }
@@ -184,8 +191,10 @@ button { font: inherit; }
   .about-heading h2 { font-size:38px; }
   .topics-grid { grid-template-columns:1fr; }
   .topic-card { padding:23px; }
-  .committee-panel { display:block; margin-top:28px; padding-top:25px; }
-  .committee-panel>p { margin-top:12px; }
+  .committee-panel { margin-top:30px; padding-top:26px; }
+  .committee-grid { grid-template-columns:1fr; gap:0; margin-top:22px; }
+  .committee-member { padding:13px 0 14px; }
+  .committee-note { margin-top:14px; }
   .footer-content { display:block; }
   .footer-links { margin-top:24px; }
 }
@@ -199,3 +208,80 @@ button { font: inherit; }
   .person-info p { font-size:11px; }
 }
 @media (prefers-reduced-motion: reduce) { html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important} }
+
+
+/* v12 — Desktop readability refinement.
+   The editorial hierarchy and mobile typography remain unchanged. */
+@media (min-width: 801px) {
+  .hero-summary { font-size: clamp(17px, 1.5vw, 19px); line-height: 1.7; }
+  .hero-location { font-size: 14px; }
+  .btn { font-size: 14px; }
+
+  .dates-label p { font-size: 14px; }
+  .date span { font-size: 11.5px; }
+  .date small { font-size: 13px; }
+
+  .heading-row p:not(.eyebrow) { font-size: 16px; line-height: 1.7; }
+  .about-body > p,
+  .cfp-copy > p:not(.eyebrow) { font-size: clamp(16px, 1.4vw, 18px); line-height: 1.78; }
+  .research-question strong { font-size: 12px; }
+  .research-question p { font-size: 18px; line-height: 1.55; }
+
+  .topic-card li { font-size: clamp(14.5px, 1.16vw, 16px); line-height: 1.68; }
+
+  .person-info p { font-size: 14.5px; line-height: 1.65; }
+  .person-info .role { font-size: 11.5px; }
+  .person-info a { font-size: 13.5px; }
+
+  .submission-card > p { font-size: 14.5px; line-height: 1.7; }
+  .paper-row { font-size: 15px; }
+  .submission-card .note { font-size: 13.5px; line-height: 1.7; }
+  .subtle-link { font-size: 13.5px; }
+
+  .committee-member strong { font-size: 16.5px; }
+  .committee-member span { font-size: 14.5px; line-height: 1.6; }
+  .committee-note { font-size: 13px; }
+
+  .footer-content p, .footer-links { font-size: 13px; }
+  .footer-bottom { font-size: 12px; }
+}
+@media (min-width: 1060px) {
+  .main-nav a { font-size: 13.5px; }
+}
+
+
+/* v13 — Author-facing information aligned to the official IEEE CBMS 2027 CFP. */
+.cfp-layout { align-items: start; }
+.paper-row { align-items: flex-start; gap: 20px; }
+.paper-kind { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px; }
+.paper-kind strong { color: var(--ink); font-weight: 800; }
+.paper-kind span { color: #647687; font-size: 12.5px; line-height: 1.55; }
+.paper-length { color: var(--ink); font-weight: 850; flex-shrink: 0; white-space: nowrap; text-align: right; }
+.author-guidelines { border-top: 1px solid #dce7e9; margin-top: 54px; padding-top: 35px; }
+.author-guidelines-heading { margin-bottom: 22px; }
+.author-guidelines-heading .eyebrow { margin-bottom: 8px; }
+.author-guidelines-heading h3 { margin: 0; font-size: 25px; font-weight: 850; letter-spacing: -.6px; }
+.author-guidelines-heading > p:not(.eyebrow) { margin: 8px 0 0; color: #657786; font-size: 14px; }
+.guideline-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 17px; }
+.guideline-card { background: white; border: 1px solid #dce7e9; border-radius: 9px; padding: 23px 23px 20px; }
+.guideline-card h4 { margin: 0 0 11px; color: var(--ink); font-size: 17px; font-weight: 850; letter-spacing: -.3px; line-height: 1.35; }
+.guideline-card p { margin: 0; color: #516777; font-size: 14px; line-height: 1.7; }
+.guidelines-footnote { color: #536b7d; font-size: 13.5px; line-height: 1.7; margin: 21px 0 0; }
+.guidelines-footnote a { color: var(--teal-dark); font-weight: 750; text-decoration: underline; text-underline-offset: 3px; }
+@media (min-width: 801px) {
+  .paper-kind span { font-size: 14px; }
+  .guideline-card p { font-size: 15.5px; line-height: 1.73; }
+  .guidelines-footnote { font-size: 14.5px; }
+}
+@media (max-width: 800px) {
+  .cfp-layout { align-items: center; }
+  .guideline-grid { grid-template-columns: 1fr; gap: 12px; }
+  .guideline-card { padding: 21px; }
+  .guideline-card p { font-size: 14px; }
+  .author-guidelines { margin-top: 35px; padding-top: 29px; }
+}
+@media (max-width: 390px) {
+  .paper-row { gap: 10px; }
+  .paper-length { font-size: 12px; }
+  .paper-kind span { font-size: 12px; }
+}
