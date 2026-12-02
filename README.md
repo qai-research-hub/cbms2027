@@ -1,36 +1,18 @@
-# Quantum AI for Healthcare — IEEE CBMS 2027 Special Track
+# IEEE CBMS 2027 – Quantum AI for Healthcare: Website v28
 
-## Version 27 — Local portrait of Samuel Yen-Chi Chen
+This version refines the wording of the scientific content against the submitted proposal (`special_track_quantum_AI_CBMS_2027.pdf`) while preserving the existing layout and the three bundled local organizer portraits.
 
-Based on version 26. The scientific Scope & Objectives, 14 Topics of Interest, three Special Track Chairs (Paolo, Samuel, Francesco) and 12 Program Committee members are unchanged.
+## Editorial structure
 
-### Updated sections
+- **Scope & Objectives:** motivation, methodological and application scope, evaluation aims, and participating research communities.
+- **Topics of Interest:** all 14 topics from the submitted proposal, organized under four editorial groupings without changing their scope.
+- **Call for Papers:** a concise invitation to submit; it no longer repeats the topic inventory or evaluation details.
+- **Important Dates and Submission:** administrative information retained from the user-provided `index.html`, rather than attributed to the submitted scientific proposal.
 
-- **Important Dates:** adds the introduction and lists all four milestones, including the conference date, using the wording provided by the organizers.
-- **Submission:** uses the requested track-specific prose: originality and peer review by the Technical Program Committee; Regular (6 pages, with potential paid extension to 8); Short (3–4 pages); no poster session; link to the CBMS 2027 website. Minor language and spelling corrections have been made.
-- **Samuel Yen-Chi Chen:** the uploaded TIFF is included as a local WebP, with its original transparency preserved. The other two local photographs are unchanged.
+## Important publication check
 
-### Important: verify track-specific submission rules before publication
+The submitted scientific proposal does **not** establish page-extension fees, minimum short-paper length, or a special-track decision to omit poster presentations. The site's existing Submission copy mentions two categories, 8-page paid extensions, and a 3-page short-paper minimum. Confirm those provisions with the IEEE CBMS 2027 Conference Program Chairs before public release, as the general conference CFP may differ.
 
-As of December 2, 2026, the **general** CBMS 2027 CFP at https://2027.cbms-conference.org/call-for-papers lists Regular (up to 6 pages), Short (up to 4 pages), and Poster (up to 2 pages). It does not currently state that regular papers can be extended to 8 pages for an additional charge, nor a three-page short-paper minimum, nor that an individual Special Track can exclude poster contributions. **Confirm the requested track-specific policy with the conference program chairs before sharing it with prospective authors.** This project preserves the text requested by the track organizers rather than silently replacing it with the general CFP.
+## Deployment
 
-### Samuel portrait — included locally
-
-The organizers supplied `dr.-samuel-yen-chi-chen (1).tiff`. The portrait has been converted into `assets/img/samuel-yen-chi-chen.webp`, retaining the original transparent background and the complete 640 × 640 image. `index.html` references this local asset directly; no remote image or download script is needed.
-
-### Files
-
-- `index.html`: all site content.
-- `assets/css/style.css`: responsive layout and photo presentation.
-- `assets/js/main.js`: mobile menu and optional image fallback.
-- `assets/img/`: hero graphic and local portraits of Paolo, Samuel, and Francesco.
-
-### Preview and publish
-
-In the folder containing `index.html`, run:
-
-```bash
-python3 -m http.server 8000
-```
-
-Open http://localhost:8000. For GitHub Pages, place the *contents* of this directory at the root of the `cbms2027` repository, with `.nojekyll` present.
+Publish `index.html`, `assets/`, and `.nojekyll` in the root of the repository. All three organizer photos are local WebP assets in `assets/img/`.
