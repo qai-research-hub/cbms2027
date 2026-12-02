@@ -11,7 +11,7 @@
   <meta property="og:image" content="assets/img/social-preview.svg">
   <title>Quantum AI for Healthcare | IEEE CBMS 2027</title>
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/style.css?v=20">
   <script src="assets/js/main.js" defer></script>
 </head>
 <body>
@@ -37,7 +37,8 @@
     <section class="hero" aria-labelledby="hero-title">
       <div class="shell hero-content">
         <div class="hero-copy">
-          <p class="eyebrow"><span class="eyebrow-line"></span> 40TH IEEE INTERNATIONAL SYMPOSIUM ON COMPUTER-BASED MEDICAL SYSTEMS</p>
+          <p class="hero-kicker"><span class="eyebrow-line" aria-hidden="true"></span> SPECIAL TRACK AT <strong>IEEE CBMS 2027</strong></p>
+          <p class="hero-conference">40th IEEE International Symposium on Computer-Based Medical Systems</p>
           <h1 id="hero-title">Quantum AI<br><span>for Healthcare<span class="title-period">.</span></span></h1>
           <p class="hero-summary">Quantum, hybrid quantum–classical, and quantum-resilient methods for biomedical data analysis, secure data sharing, and rigorous evaluation.</p>
           <div class="hero-actions">
@@ -54,7 +55,7 @@
 
     <section class="dates-strip" id="dates" aria-labelledby="dates-title">
       <div class="shell dates-content">
-        <div class="dates-label"><h2 id="dates-title">Important dates</h2><p>Aligned with IEEE CBMS 2027</p></div>
+        <div class="dates-label"><h2 id="dates-title">Important dates</h2></div>
         <div class="date"><span>Submission</span><strong>20 Jan <small>2027</small></strong></div>
         <div class="date"><span>Notification</span><strong>05 Mar <small>2027</small></strong></div>
         <div class="date"><span>Camera-ready</span><strong>15 Mar <small>2027</small></strong></div>
@@ -62,27 +63,40 @@
     </section>
 
     <section class="section about-section" id="about" aria-labelledby="about-title">
-      <div class="shell about-layout">
-        <div class="about-heading"><p class="eyebrow eyebrow-dark">SCOPE &amp; OBJECTIVES</p><h2 id="about-title">Quantum approaches for <span>complex biomedical data.</span></h2></div>
-        <div class="about-body">
-          <p>Quantum AI is an emerging field at the intersection of AI and quantum computing. Quantum machine learning and hybrid quantum–classical approaches offer new directions for learning and data analysis involving medical images, physiological signals, genomic and multi-omics data, and clinical information.</p>
-          <p>The Special Track focuses on quantum and quantum-resilient approaches for healthcare, including biomedical data analysis, post-quantum cryptography, secure data sharing, privacy-preserving learning, and optimization. Challenges of interest include high dimensionality, limited sample size, multimodal and temporal data integration, data encoding and representation, robustness, uncertainty, and privacy.</p>
-          <div class="research-question"><strong>Central research question</strong><p>Under which data regimes and tasks can quantum approaches provide measurable benefits over classical methods?</p></div>
-          <p>We welcome comparisons of quantum and classical approaches, including investigations of quantum utility through benchmarking, sample efficiency, scalability, reproducibility, and computational resource requirements. Both simulation-based studies and experiments on quantum hardware are within scope.</p>
-          <p>Clinically meaningful evaluation is encouraged, including external validation, assessment under distribution shifts, cross-institutional generalizability, and prevention of data leakage. The track aims to connect expertise in quantum AI, machine learning, biomedical informatics, medical imaging, signal processing, bioinformatics, and cybersecurity.</p>
+      <div class="shell">
+        <div class="scope-header">
+          <div class="scope-title">
+            <p class="eyebrow eyebrow-dark">THE SPECIAL TRACK</p>
+            <h2 id="about-title">Scope &amp; Objectives</h2>
+          </div>
+          <p class="scope-introduction">Quantum AI is an emerging research field at the intersection of AI and quantum computing. Recent advances in quantum machine learning and hybrid quantum–classical approaches are opening new directions for learning and data analysis.</p>
         </div>
+        <div class="scope-columns">
+          <div class="scope-column">
+            <h3>Methods and biomedical applications</h3>
+            <p>The Special Track focuses on quantum and quantum-resilient approaches for healthcare, including quantum and hybrid quantum–classical methods for biomedical data analysis, post-quantum cryptography, secure data sharing, privacy-preserving learning, and optimization.</p>
+            <p>Biomedical data of interest include medical images, physiological signals, genomic and multi-omics data, and clinical information. Relevant challenges include high dimensionality, limited sample size, multimodal and temporal integration, data encoding and representation, robustness, uncertainty, and privacy.</p>
+          </div>
+          <div class="scope-column">
+            <h3>Evaluation and practical relevance</h3>
+            <p>A central goal is to investigate where quantum approaches can address limitations of current biomedical AI methods and under which data regimes and tasks they may provide measurable benefits.</p>
+            <p>The track welcomes comparisons with classical methods, including benchmarking, sample efficiency, scalability, reproducibility, and computational resource requirements. Simulation-based studies and experiments on quantum hardware, where available, are both within scope.</p>
+            <p>Clinically meaningful evaluation is encouraged, including external validation, assessment under distribution shifts, cross-institutional generalizability, and prevention of data leakage.</p>
+          </div>
+        </div>
+        <p class="scope-community">The track brings together researchers in quantum AI, machine learning, biomedical informatics, medical imaging, signal processing, bioinformatics, and cybersecurity. By connecting methodological and application-driven perspectives, it aims to identify relevant healthcare use cases, open challenges, and sound evaluation practices.</p>
       </div>
     </section>
 
     <section class="section topics-section" id="topics" aria-labelledby="topics-title">
       <div class="shell">
-        <div class="heading-row"><div><p class="eyebrow eyebrow-dark">SCIENTIFIC SCOPE</p><h2 id="topics-title">Topics of interest<span class="title-period">.</span></h2></div><p>Topics include, but are not limited to, the following areas.</p></div>
+        <div class="heading-row"><div><p class="eyebrow eyebrow-dark">SCIENTIFIC SCOPE</p><h2 id="topics-title">Topics of Interest</h2></div><p>Topics include, but are not limited to, the following areas.</p></div>
         <div class="topics-grid">
           <article class="topic-card"><div class="topic-heading"><span class="topic-number">01</span><h3>Quantum &amp; Hybrid Learning</h3></div><ul>
             <li><strong>Quantum machine learning models</strong> — Quantum kernels, quantum neural networks, and hybrid quantum–classical architectures.</li>
             <li><strong>Quantum sequential and temporal learning</strong> — Quantum recurrent neural networks and quantum LSTMs for physiological time series, longitudinal records, and patient monitoring.</li>
-            <li><strong>Quantum reinforcement learning</strong> — Adaptive clinical decision-making, personalized treatment planning, and sequential healthcare optimization.</li>
-            <li><strong>Quantum architecture search and automated model design</strong> — Automated and hardware-aware quantum circuit design, and resource-efficient optimization.</li>
+            <li><strong>Quantum reinforcement learning</strong> — Quantum and hybrid quantum–classical approaches for adaptive clinical decision-making, personalized treatment planning, and sequential healthcare optimization.</li>
+            <li><strong>Quantum architecture search and automated model design</strong> — Automated circuit design, hardware-aware quantum circuit design, and resource-efficient optimization.</li>
             <li><strong>Biomedical data encoding and representation</strong> — Quantum representations for high-dimensional and limited-sample biomedical data.</li>
           </ul></article>
           <article class="topic-card"><div class="topic-heading"><span class="topic-number">02</span><h3>Biomedical Applications</h3></div><ul>
@@ -92,7 +106,7 @@
           </ul></article>
           <article class="topic-card"><div class="topic-heading"><span class="topic-number">03</span><h3>Security &amp; Trustworthiness</h3></div><ul>
             <li><strong>Post-quantum cryptography and secure data sharing</strong> — Quantum-resistant encryption, secure exchange of sensitive biomedical data, and healthcare data protection.</li>
-            <li><strong>Privacy-preserving and federated quantum machine learning</strong> — Federated and distributed quantum learning, and privacy-preserving biomedical data analysis.</li>
+            <li><strong>Privacy-preserving and federated quantum machine learning</strong> — Federated learning, distributed quantum learning, and privacy-preserving analysis of biomedical data.</li>
             <li><strong>Explainability, robustness, and uncertainty</strong> — Model interpretability, robustness to perturbations and noise, and uncertainty estimation.</li>
           </ul></article>
           <article class="topic-card"><div class="topic-heading"><span class="topic-number">04</span><h3>Evaluation &amp; Clinical Relevance</h3></div><ul>
@@ -105,77 +119,58 @@
     </section>
 
     <section class="section cfp-section" id="cfp" aria-labelledby="cfp-title">
-      <div class="shell cfp-layout">
-        <div class="cfp-copy">
-          <p class="eyebrow eyebrow-dark">CALL FOR PAPERS</p><h2 id="cfp-title">Submit your research<span class="title-period">.</span></h2>
-          <p>The Special Track on Quantum AI for Healthcare at IEEE CBMS 2027 invites original contributions on quantum, hybrid quantum–classical, and quantum-resilient approaches for biomedical and healthcare applications.</p>
-          <p>We welcome methodological and application-oriented studies addressing medical imaging, biomedical signals, genomics and multi-omics, clinical and multimodal data, sequential and reinforcement learning, automated quantum model design, post-quantum cryptography, secure data sharing, and privacy-preserving learning.</p>
-          <p>Contributions on benchmarking against classical methods, quantum utility, scalability, reproducibility, and clinically meaningful evaluation are encouraged. This includes external validation, distribution shifts, cross-institutional generalizability, and data leakage prevention. Simulation-based studies and experiments on quantum hardware are both welcome.</p>
-          <a class="btn btn-solid" href="https://2027.cbms-conference.org/call-for-papers" target="_blank" rel="noopener noreferrer">Official CBMS Call for Papers ↗</a>
-        </div>
-        <aside class="submission-card" aria-label="Submission requirements">
-          <h3>Submission information</h3>
-          <p>Prepare manuscripts using the IEEE two-column conference template.</p>
-          <div class="paper-row">
-            <div class="paper-kind"><strong>Regular papers</strong><span>Completed original research with substantial results.</span></div>
-            <span class="paper-length">Up to 6 pages</span>
+      <div class="shell">
+        <div class="cfp-header">
+          <div class="cfp-title-block">
+            <p class="eyebrow eyebrow-dark">SUBMIT TO THE SPECIAL TRACK</p>
+            <h2 id="cfp-title">Call for Papers</h2>
           </div>
-          <div class="paper-row">
-            <div class="paper-kind"><strong>Short papers</strong><span>Work in progress, preliminary findings, or emerging research directions.</span></div>
-            <span class="paper-length">Up to 4 pages</span>
+          <div class="cfp-intro">
+            <p>The Special Track on Quantum AI for Healthcare at IEEE CBMS 2027 invites original contributions on quantum, hybrid quantum–classical, and quantum-resilient approaches for biomedical and healthcare applications.</p>
+            <p>The track welcomes methodological and application-oriented studies addressing medical imaging, biomedical signals, genomics and multi-omics, clinical and multimodal data, as well as sequential and reinforcement learning, automated quantum model design, post-quantum cryptography, secure data sharing, and privacy-preserving learning.</p>
+            <p>Contributions investigating benchmarking against classical methods, quantum utility, scalability, reproducibility, and clinically meaningful evaluation are also encouraged. This includes studies addressing external validation, distribution shifts, cross-institutional generalizability, and data leakage prevention. Simulation-based studies and experiments on quantum hardware are both within scope.</p>
           </div>
-          <div class="paper-row">
-            <div class="paper-kind"><strong>Poster papers</strong><span>Concise contributions for poster presentation; A0 portrait format when required.</span></div>
-            <span class="paper-length">Up to 2 pages</span>
+        </div>
+
+        <div class="submission-section" id="submission" aria-labelledby="submission-title">
+          <h3 id="submission-title">Submission</h3>
+          <p>Submitted papers must be unpublished and must not be under consideration elsewhere for publication. Submissions will undergo a rigorous peer-review process conducted by the Program Committee and coordinated by the Conference Program Chairs or, where applicable, the Special Track Chairs.</p>
+          <p>This Special Track follows the three submission categories established by <a href="https://2027.cbms-conference.org/call-for-papers" target="_blank" rel="noopener noreferrer">IEEE CBMS 2027</a>:</p>
+          <ul class="submission-list">
+            <li><strong>Regular papers:</strong> Up to 6 pages, reporting completed original research and substantial results.</li>
+            <li><strong>Short papers:</strong> Up to 4 pages, presenting work in progress, preliminary findings, or emerging research directions.</li>
+            <li><strong>Poster papers:</strong> Up to 2 pages, presenting concise research contributions. An A0 portrait poster should be prepared where required.</li>
+          </ul>
+          <p>Accepted contributions will be presented in accordance with the official CBMS 2027 program and publication requirements. At least one author of each accepted paper is expected to register and present the work in person.</p>
+          <p>The template, formatting guidelines, and paper submission instructions are available from the <a href="https://2027.cbms-conference.org/call-for-papers" target="_blank" rel="noopener noreferrer">main conference website</a>. Manuscripts must follow the IEEE two-column format and be submitted through the official conference submission platform once the link is announced.</p>
+          <p class="submission-ethics">Authors should also address applicable research-ethics, consent, privacy, and data-protection requirements, as described in the official Call for Papers.</p>
+          <div class="submission-actions">
+            <a class="btn btn-solid" href="https://2027.cbms-conference.org/call-for-papers" target="_blank" rel="noopener noreferrer">Official CBMS 2027 Call for Papers <span aria-hidden="true">↗</span></a>
+            <a class="submission-template-link" href="https://www.ieee.org/conferences/publishing/templates.html" target="_blank" rel="noopener noreferrer">IEEE manuscript templates ↗</a>
           </div>
-          <p class="note">Use the official CBMS 2027 submission system when announced. Follow the instructions for selecting this Special Track, where applicable.</p>
-          <a class="subtle-link" href="https://www.ieee.org/conferences/publishing/templates.html" target="_blank" rel="noopener noreferrer">IEEE manuscript templates ↗</a>
-        </aside>
-      </div>
-      <div class="shell author-guidelines" aria-label="Author guidelines">
-        <div class="author-guidelines-heading">
-          <p class="eyebrow eyebrow-dark">INFORMATION FOR AUTHORS</p>
-          <h3>Submission, review &amp; presentation</h3>
-          <p>Key requirements from the official CBMS 2027 Call for Papers.</p>
         </div>
-        <div class="guideline-grid">
-          <article class="guideline-card">
-            <h4>Originality &amp; peer review</h4>
-            <p>Submissions must report original, unpublished work and must not be under review elsewhere. Manuscripts will undergo peer review coordinated by the conference Program Chairs or, where applicable, the Special Track Chairs.</p>
-          </article>
-          <article class="guideline-card">
-            <h4>Research ethics &amp; data protection</h4>
-            <p>Authors must address relevant ethical aspects, including institutional approval or exemption, informed consent where applicable, and compliance with privacy and data-protection requirements for sensitive clinical data.</p>
-          </article>
-          <article class="guideline-card">
-            <h4>Proceedings &amp; in-person presentation</h4>
-            <p>Accepted camera-ready contributions are expected to appear in the CBMS 2027 proceedings, subject to publication requirements. At least one author per accepted contribution is expected to register and present in person.</p>
-          </article>
-        </div>
-        <p class="guidelines-footnote">The track anticipates 1–2 scientific sessions (approximately 4–5 papers per session), subject to the review outcome and conference scheduling. For complete and authoritative requirements, refer to the <a href="https://2027.cbms-conference.org/call-for-papers" target="_blank" rel="noopener noreferrer">official CBMS 2027 Call for Papers ↗</a>.</p>
       </div>
     </section>
 
     <section class="section people-section" id="organizers" aria-labelledby="organizers-title">
       <div class="shell">
-        <div class="heading-row compact-heading"><div><p class="eyebrow eyebrow-dark">ORGANIZING TEAM</p><h2 id="organizers-title">Meet the organizers<span class="title-period">.</span></h2></div><p>Combining expertise in quantum machine learning and biomedical AI.</p></div>
+        <div class="heading-row compact-heading"><div><p class="eyebrow eyebrow-dark">ORGANIZING COMMITTEE</p><h2 id="organizers-title">Special Track Chairs</h2></div></div>
         <div class="people-grid">
           <article class="person-card">
-            <div class="person-photo" aria-label="Portrait of Paolo Soda"><span class="person-initials" aria-hidden="true">PS</span><img src="https://events.dimes.unical.it/ichi2025/wp-content/uploads/sites/26/2024/09/PaoloSodaUniEcampus.jpg" alt="Paolo Soda" loading="lazy" data-photo="paolo-soda"></div>
-            <div class="person-info"><h3>Paolo Soda</h3><p>Università Campus Bio-Medico di Roma, Italy<br>Umeå University, Sweden</p><span class="role">Special Track Chair</span><a href="https://www.unicampus.it/en/people/prof-paolo-soda/" target="_blank" rel="noopener noreferrer" aria-label="Paolo Soda's university profile">Profile ↗</a></div>
+            <div class="person-photo" aria-label="Portrait of Paolo Soda"><span class="person-initials" aria-hidden="true">PS</span><img src="assets/img/paolo-soda.webp" alt="Paolo Soda" loading="eager" data-photo="paolo-soda"></div>
+            <div class="person-info"><h3>Paolo Soda</h3><p>Università Campus Bio-Medico di Roma, Italy<br>Umeå University, Sweden</p><span class="role">Special Track Chair</span></div>
           </article>
           <article class="person-card">
             <div class="person-photo" aria-label="Portrait of Samuel Yen-Chi Chen"><span class="person-initials" aria-hidden="true">SC</span><img src="https://pbs.twimg.com/profile_images/1136466520396115970/UQDNHGXp.png" alt="Samuel Yen-Chi Chen" loading="lazy" data-photo="samuel-chen"></div>
-            <div class="person-info"><h3>Samuel Yen-Chi Chen</h3><p>Wells Fargo Bank<br>Quantum Machine Learning</p><span class="role">Special Track Chair</span><a href="https://www.sycchen.com/" target="_blank" rel="noopener noreferrer" aria-label="Samuel Yen-Chi Chen's website">Profile ↗</a></div>
+            <div class="person-info"><h3>Samuel Yen-Chi Chen</h3><p>Wells Fargo Bank, USA</p><span class="role">Special Track Chair</span></div>
           </article>
           <article class="person-card">
-            <div class="person-photo" aria-label="Portrait placeholder for Francesco Di Feola"><span class="person-initials" aria-hidden="true">FD</span><img src="assets/img/francesco-di-feola.jpg" alt="Francesco Di Feola" loading="lazy" data-photo="francesco-di-feola"></div>
-            <div class="person-info"><h3>Francesco Di Feola</h3><p>Umeå University, Sweden<br>Biomedical AI &amp; Medical Imaging</p><span class="role">Special Track Chair</span><a href="https://www.umu.se/en/staff/francesco-feola/" target="_blank" rel="noopener noreferrer" aria-label="Francesco Di Feola's university profile">Profile ↗</a></div>
+            <div class="person-photo" aria-label="Portrait of Francesco Di Feola"><span class="person-initials" aria-hidden="true">FD</span><img src="assets/img/francesco-di-feola.webp" alt="Francesco Di Feola" loading="eager" data-photo="francesco-di-feola"></div>
+            <div class="person-info"><h3>Francesco Di Feola</h3><p>Umeå University, Sweden</p><span class="role">Special Track Chair</span></div>
           </article>
         </div>
         <div class="committee-panel" id="committee" aria-labelledby="committee-title">
           <div class="committee-panel-heading">
-            <p class="eyebrow eyebrow-dark">SCIENTIFIC REVIEW</p>
             <h3 id="committee-title">Program Committee</h3>
           </div>
           <div class="committee-grid" role="list" aria-label="Program Committee members">
@@ -191,7 +186,7 @@
             <div class="committee-member" role="listitem"><strong>Irene Iele</strong><span>Università Campus Bio-Medico di Roma, Italy</span></div>
             <div class="committee-member" role="listitem"><strong>Shinjae Yoo</strong><span>Brookhaven National Laboratory, USA</span></div>
           </div>
-          <p class="committee-note"><span aria-hidden="true">*</span> Confirmation pending for the marked names, as indicated in the submitted proposal.</p>
+          <p class="committee-note"><span aria-hidden="true">*</span> Confirmation pending.</p>
         </div>
       </div>
     </section>
