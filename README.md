@@ -1,6 +1,16 @@
-# IEEE CBMS 2027 — Quantum AI for Healthcare · Version 21
+# IEEE CBMS 2027 — Quantum AI for Healthcare · Version 24
 
 A static website for the IEEE CBMS 2027 Special Track, based on the submitted scientific proposal.
+
+## Version 24 changes
+- Added Jiook Cha (Seoul National University, Korea) to the Program Committee.
+- Removed pending-confirmation asterisks and the accompanying footnote; names are now displayed without markers.
+- Program Committee now contains 12 members.
+
+## Version 23 changes
+- Shortened the introductory Call for Papers from three descriptive paragraphs to one invitation to submit.
+- Scope & Objectives explains scientific goals, Topics of Interest defines the subject areas, and Submission specifies requirements.
+- Retained all 14 topics, all committee members, page-limit information, imagery and responsive layout.
 
 ## Version 21 changes
 - Removed the Profile links under all three Special Track Chairs.
@@ -32,7 +42,7 @@ Upload the *contents* of this directory to the repository root, including `index
 
 ## Editorial notes
 - The 2027 conference rules take precedence over previous years' track websites.
-- Francesco Mauro and Chi-Sheng Chen remain marked as confirmation pending according to the submitted proposal.
+- All Program Committee names are listed without confirmation markers, as requested for the website.
 - Direct submission links should be updated when the conference portal becomes available.
 
 
@@ -43,3 +53,8 @@ Upload the *contents* of this directory to the repository root, including `index
 - Francesco's photograph now aligns with the upper edge of its portrait panel to remove the blank strip.
 - Samuel's externally hosted dark-background portrait receives a local SVG silhouette mask, improving its appearance on the white organizer card. Because only a remote portrait with a dark background is available, a perfectly clean hair-level cutout cannot be guaranteed; a source portrait on white or transparent background is recommended for the definitive website.
 - Scientific content, committee members, deadlines and CBMS 2027 submission categories are otherwise unchanged.
+
+
+## Version 25 update
+
+Updated peer-review coordination wording in the Submission section. All other website content and assets unchanged.

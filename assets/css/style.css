@@ -1,5 +1,5 @@
 /* Quantum AI for Healthcare · IEEE CBMS 2027
-   Version 22: institutional typography, editorial cleanup, portrait presentation. */
+   Version 23: concise Call for Papers, preserving scientific scope and submission guidance. */
 
 :root {
   color-scheme: light;
@@ -161,9 +161,6 @@ h1,h2,h3,h4,p { overflow-wrap: break-word; }
 .committee-member { display:flex; flex-direction:column; gap:5px; min-width:0; padding:15px 0 16px; border-top:1px solid #e4eaed; }
 .committee-member strong { color:#1a3145; font-size:17.5px; line-height:1.37; font-weight:700; }
 .committee-member span { color:#5a7181; font-size:15.5px; line-height:1.5; }
-.committee-member sup { color:var(--teal-dark); font-size:12px; margin-left:3px; }
-.committee-note { margin:21px 0 0; color:#5b7080; font-size:14px; }
-.committee-note span { color:var(--teal-dark); font-weight:800; }
 
 /* Footer */
 .footer { color:#f4f9fc; background:#0f2235; padding:38px 0; }
