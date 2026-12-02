@@ -34,3 +34,12 @@ Upload the *contents* of this directory to the repository root, including `index
 - The 2027 conference rules take precedence over previous years' track websites.
 - Francesco Mauro and Chi-Sheng Chen remain marked as confirmation pending according to the submitted proposal.
 - Direct submission links should be updated when the conference portal becomes available.
+
+
+## Version 22 (typography and photo presentation)
+
+- Updated typography to an Arial/Helvetica academic conference style, with more restrained heading weights, improved contrast, and clearer paragraph rhythm.
+- Removed the Topics introductory sentence, separate research-ethics sentence, footer email, and independent-site disclaimer as requested.
+- Francesco's photograph now aligns with the upper edge of its portrait panel to remove the blank strip.
+- Samuel's externally hosted dark-background portrait receives a local SVG silhouette mask, improving its appearance on the white organizer card. Because only a remote portrait with a dark background is available, a perfectly clean hair-level cutout cannot be guaranteed; a source portrait on white or transparent background is recommended for the definitive website.
+- Scientific content, committee members, deadlines and CBMS 2027 submission categories are otherwise unchanged.

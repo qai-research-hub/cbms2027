@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs><filter id="soft"><feGaussianBlur stdDeviation="2.3"/></filter></defs>
+<!-- Soft silhouette matching the contours of the linked 512x512 headshot. -->
+<path filter="url(#soft)" fill="#fff" d="M26 512 C34 451 65 400 117 371 C139 358 161 349 183 338 C164 317 151 284 149 259 C136 242 135 224 143 208 C143 150 148 102 176 66 C202 25 245 8 299 9 C353 10 386 38 396 78 C408 119 410 163 400 207 C405 249 383 291 357 316 C353 326 350 332 362 340 C415 357 465 395 487 451 L507 512 Z"/>
+</svg>
